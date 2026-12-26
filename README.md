@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Jaydev! 👋</h1>
-<h3 align="center"> Senior Data Scientist at Wolters Kluwer, Kaggle Competitions Expert, MSc in Computer Science</h3>
+<h3 align="center">Inference Research & Development at JarvisLabs AI, Kaggle Competitions Expert, MSc in Computer Science</h3>
 
 <p align="center">Currently spending most of the time in Deep learning. Specifically Transformer's models(Encoders, LLM's) training and understanding different architectures.</p>
 
@@ -24,14 +24,24 @@
 
 ### LLM Inference
 - Quantization Aware Training and Post training quantization using unsloth ang torchAO : ([Link](https://www.e2enetworks.com/blog/train-4bit-llms-qat-unsloth))
-- Speculative Decoding in vLLM: Complete Guide to Faster LLM Inference : ([Link](https://docs.jarvislabs.ai/blog/speculative-decoding-vllm-faster-llm-inference))
+- Speculative Decoding in vLLM: Complete Guide to Faster LLM Inference : ([Link](https://jarvislabs.ai/blog/speculative-decoding-vllm-faster-llm-inference))
   - draft model,n-gram, suffix, mlp speculators, eagle techniques  
-- The Complete Guide to LLM Quantization with vLLM: Benchmarks & Best Practices : ([Link](https://docs.jarvislabs.ai/blog/vllm-quantization-complete-guide-benchmarks))
+- The Complete Guide to LLM Quantization with vLLM: Benchmarks & Best Practices : ([Link](https://jarvislabs.ai/blog/vllm-quantization-complete-guide-benchmarks))
   - AWQ, GPTQ, Marlin-AWQ, Marlin-AWQ, GGUF, BnB.
-- vLLM Optimization Techniques: 5 Practical Methods to Improve Performance : ([Link](https://docs.jarvislabs.ai/blog/vllm-optimization-techniques))
+- vLLM Optimization Techniques: 5 Practical Methods to Improve Performance : ([Link](https://jarvislabs.ai/blog/vllm-optimization-techniques))
   - Prefix caching, kv-cache quantization, CPU offloading, Disaggregated prefill/decode, zero reload sleep mode. 
-- Scaling LLM Inference: Data, Pipeline & Tensor Parallelism in vLLM : ([Link](https://docs.jarvislabs.ai/blog/scaling-llm-inference-dp-pp-tp))
+- Scaling LLM Inference: Data, Pipeline & Tensor Parallelism in vLLM : ([Link](https://jarvislabs.ai/blog/scaling-llm-inference-dp-pp-tp))
   - Tensor Parallelism, Data Parallelism, Pipeline Parallelism
+- Expert Parallelism and Mixed Parallelism Strategies in vLLM : ([Link](https://jarvislabs.ai/blog/expert-parallelism-mixed-strategies-vllm))
+  - Expert Parallelism (EP), mixed PP+DP and PP+TP strategies, H100 benchmarks on Qwen3.5-35B-A3B and dense models.
+- SGLang vs vLLM: H100 Benchmarks, with TensorRT-LLM : ([Link](https://jarvislabs.ai/blog/vllm-sglang-trtllm-comparison))
+  - H100 throughput, TTFT, and decode latency benchmarks across SGLang, vLLM, and TensorRT-LLM.
+- What NVFP4 Gets You on the RTX PRO 6000 Blackwell : ([Link](https://jarvislabs.ai/blog/nvfp4-rtxpro-6000))
+  - BF16, FP8, and NVFP4 serving benchmarks on RTX PRO 6000 Blackwell with ShareGPT throughput and GPQA/ARC accuracy.
+- Four Blackwell Formats, One Model: Quantizing Qwen3-32B on RTX PRO 6000 : ([Link](https://jarvislabs.ai/blog/blackwell-dtypes-qwen3-32b))
+  - FP8, MXFP8, NVFP4, and MXFP4 quantization with AWQ, quality evaluation, and vLLM serving benchmarks.
+- KV Cache Quantization, Measured: What FP8 and NVFP4 Cost in Accuracy : ([Link](https://jarvislabs.ai/blog/kv-cache-quantization-fp8-nvfp4))
+  - FP8 and NVFP4 KV-cache quantization in vLLM on H200 (Qwen3.8-27B & Gemma 4 31B), capacity gains vs long-context accuracy.
 
 
 ### Tokn : LLM Inference server
@@ -39,6 +49,8 @@
 
   
 ### My Blogs ([NeuroBits](https://substack.com/@jaydevtonde))
+- DPO - Direct Preference Optimization using Huggingface TRL ([Link](https://jaydevtonde.substack.com/p/dpo-direct-preference-optimization))
+- MatFormer : One model, many sizes ([Link](https://jaydevtonde.substack.com/p/matformer-one-model-many-sizes))
 - Understanding Model Memory Calculations  ([Link](https://jaydevtonde.substack.com/p/understanding-model-memory-calculations))
 - RNA Transformer : Encoder modeling RNA Sequnces to predict 3D Structure ([Link](https://jaydevtonde.substack.com/p/rna-transformer))
 - Optimizing PyTorch Model Training: Balancing Speed and Memory Efficiency  ([Link](https://jaydevtonde.substack.com/p/optimizing-pytorch-model-training))
